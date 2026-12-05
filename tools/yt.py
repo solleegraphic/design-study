@@ -19,7 +19,7 @@ def frame(v, t, cap=""):
     sb=v["sb"]; k=min(tsec(t)//(sb["ms"]//1000), sb["n"]-1)
     sheet, pos = k//(sb["c"]*sb["r"]), k%(sb["c"]*sb["r"])
     x, y = pos % sb["c"], pos // sb["c"]
-    url = sb["base"].replace("$L","3").replace("$N",f"M{sheet}")+"&sigh="+sb["sig"]
+    url = sb["base"].replace("$L",str(sb.get("L",3))).replace("$N",f"M{sheet}")+"&sigh="+sb["sig"]
     px = 0 if sb["c"]==1 else x*100/(sb["c"]-1); py = 0 if sb["r"]==1 else y*100/(sb["r"]-1)
     return (f'<a class="fr" href="https://www.youtube.com/watch?v={v["id"]}&t={tsec(t)}s" target="_blank" rel="noopener">'
             f'<span class="sp" style="background-image:url(\'{url}\');background-size:{sb["c"]*100}% {sb["r"]*100}%;background-position:{px}% {py}%"></span>'
@@ -48,7 +48,7 @@ def gallery(v):
     items=[]
     for m in range(sheets):
         a=m*per*secs; b=min((m+1)*per*secs, v["len"])
-        url=sb["base"].replace("$L","3").replace("$N",f"M{m}")+"&sigh="+sb["sig"]
+        url=sb["base"].replace("$L",str(sb.get("L",3))).replace("$N",f"M{m}")+"&sigh="+sb["sig"]
         f=lambda s: f"{s//3600}:{s%3600//60:02d}:{s%60:02d}" if s>=3600 else f"{s//60}:{s%60:02d}"
         items.append(f'<a class="g" href="https://www.youtube.com/watch?v={v["id"]}&t={a}s" target="_blank" rel="noopener"><img loading="lazy" src="{url}" alt="{f(a)}–{f(b)} 장면"><span>{f(a)} – {f(b)}</span></a>')
     return "\n".join(items)
