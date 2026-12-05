@@ -17,7 +17,8 @@
    (자막 timedtext API는 빈 응답이라 쓰지 않는다.)
 3. 자막: 설명란 펼치기(`#expand` 클릭) → `ytd-video-description-transcript-section-renderer button` 클릭 → 몇 초 대기 →
    `document.querySelectorAll('transcript-segment-view-model, ytd-transcript-segment-renderer')`의 innerText.
-   `"1:02:03 1 hour, 2 minutes, 3 seconds 텍스트"` 형식이므로 정규식으로 `시각 텍스트`로 줄인 뒤 25,000자씩 나눠 읽는다. 설명란(연사·일시)도 읽는다.
+   영어 UI면 `"1:02:03 1 hour, 2 minutes, 3 seconds 텍스트"`, 한국어 UI면 `"7:41 7분 41초 텍스트"`(또는 `1시간 2분 3초`) 형식이다. 두 형식 모두 처리하는 정규식
+   `/^(\d+(?::\d+)+)\s+(?:(?:\d+\s*(?:hours?|minutes?|seconds?|시간|분|초),?\s*)+)?(.*)$/` 로 `시각 텍스트`로 줄인 뒤 25,000자씩 나눠 읽는다. 설명란(연사·일시)도 읽는다.
    재생은 `document.querySelector('video').pause()`.
 4. 구성 파악 → `tools/v_<ID>.py` 작성. `tools/v_JA6PTvx3Kg4.py`를 형식 견본으로 그대로 따른다
    (SLUG=`YYYY-MM-DD-영문요약`, limits / speaker / tldr / parts[sections: t,title,summary,quotes,frames,extra] / gaps / sources).
@@ -27,6 +28,9 @@
 6. 커밋·푸시: `git -c user.name=solleegraphic -c user.email=solleegraphic@users.noreply.github.com commit` 후 `git pull --rebase` → `git -c push.negotiate=true push`.
    커밋 메시지 끝에 Co-Authored-By 줄.
 7. 다음 영상으로. 한 번 실행에서 **최대 2편**, 시작 후 50분이 넘었으면 새 영상을 시작하지 않는다.
+
+## 장면(frames) 캡션
+- 스토리보드 장면을 직접 보지 못했으면 캡션은 그 시각 발언 기준이라고 limits에 적는다.
 
 ## 멈춤 조건
 - 내장 브라우저에 연결 안 됨(데스크톱 앱 꺼짐/맥 잠자기) → 작업하지 않고 그 사실만 기록.
