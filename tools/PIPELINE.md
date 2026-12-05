@@ -1,7 +1,7 @@
 # PaTV 연찬 학습 페이지 만들기 — 작업 절차 (자동 실행용)
 
 이 저장소(solleegraphic/design-study)는 솔 님의 학습 사이트입니다. https://solleegraphic.github.io/design-study/
-`tools/videos.tsv`(최신순 61편) 중 `tools/done.json`에 없는 영상을 **최신순으로** 하나씩 정리합니다.
+`tools/queue.txt`(우선 처리 목록 10편, 위에서부터 순서대로) 중 `tools/done.json`에 없는 영상만 하나씩 정리합니다. **queue.txt에 없는 영상은 처리하지 않습니다.** 목록을 모두 마치면 새 영상을 시작하지 않고 `tools/log.md`에 '큐 완료'만 적고 끝냅니다. 영상 정보(날짜·제목·자막 언어)는 `tools/videos.tsv`에서 찾습니다.
 
 ## 원칙 (사용자 전역 규칙)
 - 내용 누락 금지. 요약은 직관적으로, **근거는 요약 아래 토글**(장면 + 자막 원문 + ▶시각 링크).
