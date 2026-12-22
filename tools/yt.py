@@ -57,10 +57,20 @@ CSS = open(__file__.replace("yt.py","style.css"),encoding="utf-8").read()
 
 import json as _json
 _ONE=_json.load(open(__file__.replace("yt.py","one.json"),encoding="utf-8"))
+_TAKE=_json.load(open(__file__.replace("yt.py","take.json"),encoding="utf-8"))
 def one(key, color="var(--t1)"):
-    """맨 위 한 줄 요약(tools/one.json). 없으면 빈 문자열."""
-    t=_ONE.get(key)
-    return ("""<p class="one" style="margin:0 0 14px;font-size:17px;line-height:1.6;font-weight:600;color:%s"><span style="display:inline-block;font-size:12px;line-height:18px;font-weight:700;color:#fff;background:#f4319c;border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px">한 줄 요약</span>%s</p>""" % (color, E(t))) if t else ""
+    """맨 위 한 줄 요약(tools/one.json) + 바로 해 볼 3가지(tools/take.json). 없으면 빈 문자열."""
+    t=_ONE.get(key); out=""
+    if t:
+        out+=('<p class="one" style="margin:0 0 14px;font-size:17px;line-height:1.6;font-weight:600;color:%s"><span style="display:inline-block;font-size:12px;line-height:18px;font-weight:700;color:#fff;background:#f4319c;border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px">한 줄 요약</span>%s</p>' % (color, E(t)))
+    k=_TAKE.get(key)
+    if k:
+        lis="".join('<li style="margin:4px 0">%s</li>' % E(x) for x in k)
+        out+=('<div class="take" style="margin:0 0 16px;padding:14px 18px;background:#feeaf4;border-radius:12px">'
+              '<p style="margin:0 0 6px;font-size:13px;line-height:20px;font-weight:700;color:#d6157f">그래픽 디자이너로서 바로 해 볼 3가지</p>'
+              '<ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.55;color:#191f28">%s</ol>'
+              '<p style="margin:8px 0 0;font-size:12px;line-height:18px;color:#6b7684">강연 내용을 바탕으로 정리한 제안입니다. 연사가 직접 권한 말은 아래 본문과 근거에서 확인하세요.</p></div>' % lis)
+    return out
 
 def page(v):
     secs = "\n".join(
