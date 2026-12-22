@@ -55,6 +55,13 @@ def gallery(v):
 
 CSS = open(__file__.replace("yt.py","style.css"),encoding="utf-8").read()
 
+import json as _json
+_ONE=_json.load(open(__file__.replace("yt.py","one.json"),encoding="utf-8"))
+def one(key, color="var(--t1)"):
+    """맨 위 한 줄 요약(tools/one.json). 없으면 빈 문자열."""
+    t=_ONE.get(key)
+    return ("""<p class="one" style="margin:0 0 14px;font-size:17px;line-height:1.6;font-weight:600;color:%s"><span style="display:inline-block;font-size:12px;line-height:18px;font-weight:700;color:#fff;background:#f4319c;border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px">한 줄 요약</span>%s</p>""" % (color, E(t))) if t else ""
+
 def page(v):
     secs = "\n".join(
         f'<section id="p{i}"><h2><span class="n">{i+3}</span>{p["h"]}</h2><p class="lead">{p["lead"]}</p>'
@@ -70,6 +77,7 @@ def page(v):
 <header class="hero"><div class="wrap">
 <p class="kicker"><a href="../../">솔 디자인 스터디</a> · {v['date']} · PaTV 라이브 · {v['len']//60}분</p>
 <h1>{v['h1']}</h1>
+{one(v['id'])}
 <p class="meta">{v['meta']} · <a style="color:#c9cdd8" href="https://www.youtube.com/watch?v={v['id']}" target="_blank">유튜브 원본 보기</a></p>
 </div></header>
 <nav class="toc"><div class="wrap"><a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a>{toc}<a href="#gallery">장면 전체</a><a href="#gaps">확인 못한 것</a><a href="#sources">출처</a></div></nav>

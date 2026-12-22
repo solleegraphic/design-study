@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 import os
 TOOLS=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(TOOLS)
-import html, json, os
+import html, json, os, sys
+sys.path.insert(0,TOOLS); import yt
 E = html.escape
 
 def img(name, alt, cap=""):
@@ -315,6 +316,7 @@ def page():
 <header class="hero"><div class="wrap">
 <p class="kicker"><a href="../../">솔 디자인 스터디</a> · 2026.12.05 · OVERRIDE EP.03</p>
 <h1>From Maker <em>to Director.</em><br>AI 시대, 실리콘밸리 디자이너의 요즘은 어떤가요?</h1>
+{yt.one('override')}
 <p class="meta">PLAYMAKER 성지나 · Meta Lead Product Designer · 유튜브 라이브 화면 녹화 93분 · 이 페이지 하나로 세션 전체를 복습합니다</p>
 </div></header>
 <nav class="toc"><div class="wrap">
