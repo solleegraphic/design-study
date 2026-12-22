@@ -133,6 +133,60 @@ a.fr .sp{display:block;width:100%;aspect-ratio:16/9;border-radius:var(--r2);back
 @media(max-width:640px){.item{grid-template-columns:1fr}}
 footer{padding:48px 0 64px;color:var(--t4);font-size:13px}
 .src li{margin-bottom:6px;font-size:14px}
+/* ── UX: 홈 버튼, 현재 위치, 맨 위로, 이전·다음, 찾기, 모바일 ── */
+html{scroll-padding-top:72px}
+nav.toc .wrap{position:relative;padding-left:0}
+nav.toc a.home{position:sticky;left:0;z-index:1;background:#fff;color:var(--blue2);border-radius:0;padding-left:24px;margin-right:6px}
+nav.toc a.home::after{content:"";position:absolute;left:100%;top:0;bottom:0;width:14px;background:linear-gradient(90deg,#fff,rgba(255,255,255,0));pointer-events:none}
+nav.toc a.home:hover{background:#fff;color:var(--blue);text-decoration:underline}
+nav.toc a.on{background:var(--bluebg);color:var(--blue2)}
+.card>p,.card>ul,.card>ol,.alert li,.tldr .row p{max-width:46em}
+button.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:6;width:48px;height:48px;border:0;border-radius:50%;background:var(--t1);color:#fff;font-size:20px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+button.totop:hover{background:#000}
+button.totop[hidden]{display:none}
+button.exall{display:inline-block;margin:12px 0 0;border:0;border-radius:var(--r3);background:var(--bluebg);color:var(--blue2);font:inherit;font-size:13px;font-weight:600;line-height:20px;padding:8px 14px;cursor:pointer}
+button.exall:hover{background:#fcd9ea}
+nav.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:56px 0 0}
+nav.pn a{display:block;background:var(--bg2);border-radius:var(--r1);padding:16px 20px;color:var(--t1);font-weight:600;line-height:1.45}
+nav.pn a:hover{background:var(--bg3);text-decoration:none}
+nav.pn a small{display:block;font-size:12px;font-weight:600;color:var(--blue2);margin-bottom:4px}
+nav.pn a.nx{text-align:right}
+nav.pn a.hm{grid-column:1/-1;text-align:center;background:var(--bluebg);color:var(--blue2)}
+nav.pn a.hm:hover{background:#fcd9ea}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+/* 허브: 찾기와 연도 */
+.find{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);padding:12px 0;margin:0 0 8px}
+.find input{width:100%;border:1px solid var(--line);border-radius:var(--r2);background:var(--bg2);font:inherit;font-size:16px;color:var(--t1);padding:12px 16px;-webkit-appearance:none;appearance:none}
+.find input:focus{background:#fff;border-color:var(--blue);outline:0}
+.yrs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0}
+.yrs a{white-space:nowrap;font-size:13px;font-weight:600;color:var(--t3);background:var(--fill);border-radius:999px;padding:8px 14px;line-height:18px}
+.yrs a:hover{color:var(--blue2);background:var(--bluebg);text-decoration:none}
+.cnt{font-size:13px;color:var(--t4);margin:8px 2px 0}
+h3.yr{margin:28px 0 10px;font-size:17px;color:var(--t3);scroll-margin-top:24px}
+h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
+.item .sm{display:block;font-size:14px;font-weight:500;color:var(--t2);line-height:1.55;margin-top:4px}
+.item .mt{display:block;font-size:13px;font-weight:500;color:var(--t4);margin-top:4px}
+.item[hidden],h3.yr[hidden]{display:none}
+.item{align-items:start}
+.item .d{padding-top:2px}
+.none{color:var(--t3);padding:24px 4px}
+@media(max-width:640px){
+  .wrap{padding:0 16px}
+  header.hero{padding:32px 0 20px}
+  section{padding:36px 0 4px}
+  h2{font-size:21px}
+  .card{padding:16px 16px}.alert{padding:18px 16px}.key{padding:16px}
+  .tldr .row{padding:16px}
+  nav.toc a{padding:12px 10px}
+  nav.toc a.home{padding-left:16px}
+  .q{grid-template-columns:70px 1fr;gap:8px}
+  .frs{grid-template-columns:repeat(2,1fr)}
+  .gallery.sb{grid-template-columns:1fr}
+  .item{padding:14px 16px;gap:4px}
+  nav.pn{grid-template-columns:1fr}
+  nav.pn a.nx{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="hero"><div class="wrap">
 <p class="kicker"><a href="../../">솔 디자인 스터디</a> · 2026.12.05 · OVERRIDE EP.03</p>
@@ -141,7 +195,7 @@ footer{padding:48px 0 64px;color:var(--t4);font-size:13px}
 <p class="meta">PLAYMAKER 성지나 · Meta Lead Product Designer · 유튜브 라이브 화면 녹화 93분 · 이 페이지 하나로 세션 전체를 복습합니다</p>
 </div></header>
 <nav class="toc"><div class="wrap">
-<a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#flow">3 진행 순서</a>
+<a class="home" href="../../" aria-label="솔 디자인 스터디 목록으로">← 목록</a><a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#flow">3 진행 순서</a>
 <a href="#r1">4 Round 1</a><a href="#r2">5 Round 2</a><a href="#r3">6 Round 3</a><a href="#qa">7 Q&amp;A</a><a href="#indirect">8 간접 발언</a><a href="#gallery">9 슬라이드 전체</a><a href="#gaps">10 확인 못한 것</a><a href="#sources">출처</a>
 </div></nav>
 <main class="wrap">
@@ -403,6 +457,19 @@ footer{padding:48px 0 64px;color:var(--t4);font-size:13px}
 <li>주최 채널(마무리 슬라이드): YouTube @파이디자인스쿨 · Instagram @phi.instituteofdesign · Website</li>
 </ul>
 </section>
+<nav class="pn" aria-label="목록"><a class="hm" href="../../">솔 디자인 스터디 목록으로</a></nav>
 </main>
 <footer><div class="wrap"><a href="../../">← 솔 디자인 스터디 목록</a> · 솔 디자인 스터디 · 2026.12.05 세션 정리 · 슬라이드 이미지는 개인 학습용으로 녹화 화면에서 추출했습니다(저작권은 연사와 주최 측에 있습니다).</div></footer>
+<script>(function(){var d=document,nav=d.querySelector('nav.toc .wrap');
+var b=d.createElement('button');b.className='totop';b.type='button';b.setAttribute('aria-label','맨 위로');b.title='맨 위로';b.textContent='↑';b.hidden=true;d.body.appendChild(b);
+b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+window.addEventListener('scroll',function(){b.hidden=window.scrollY<600},{passive:true});
+var ev=d.querySelectorAll('details.ev'),lim=d.getElementById('limit');
+if(ev.length&&lim){var x=d.createElement('button'),op=false;x.className='exall';x.type='button';x.textContent='근거 모두 펼치기';
+x.onclick=function(){op=!op;ev.forEach(function(e){e.open=op});x.textContent=op?'근거 모두 접기':'근거 모두 펼치기'};lim.appendChild(x)}
+if(nav&&'IntersectionObserver' in window){var L={},cur;nav.querySelectorAll('a[href^="#"]').forEach(function(a){L[a.getAttribute('href').slice(1)]=a});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=L[e.target.id];if(!a||a===cur)return;
+if(cur)cur.classList.remove('on');a.classList.add('on');cur=a;nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.clientWidth/2,behavior:'smooth'})})},{rootMargin:'-15% 0px -75% 0px'});
+Object.keys(L).forEach(function(id){var t=d.getElementById(id);if(t)io.observe(t)})}
+})();</script>
 </body></html>

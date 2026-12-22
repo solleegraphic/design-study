@@ -320,7 +320,7 @@ def page():
 <p class="meta">PLAYMAKER 성지나 · Meta Lead Product Designer · 유튜브 라이브 화면 녹화 93분 · 이 페이지 하나로 세션 전체를 복습합니다</p>
 </div></header>
 <nav class="toc"><div class="wrap">
-<a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#flow">3 진행 순서</a>
+{yt.HOME}<a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#flow">3 진행 순서</a>
 <a href="#r1">4 Round 1</a><a href="#r2">5 Round 2</a><a href="#r3">6 Round 3</a><a href="#qa">7 Q&amp;A</a><a href="#indirect">8 간접 발언</a><a href="#gallery">9 슬라이드 전체</a><a href="#gaps">10 확인 못한 것</a><a href="#sources">출처</a>
 </div></nav>
 <main class="wrap">
@@ -476,8 +476,10 @@ def page():
 <li>주최 채널(마무리 슬라이드): YouTube @파이디자인스쿨 · Instagram @phi.instituteofdesign · Website</li>
 </ul>
 </section>
+<nav class="pn" aria-label="목록"><a class="hm" href="../../">솔 디자인 스터디 목록으로</a></nav>
 </main>
 <footer><div class="wrap"><a href="../../">← 솔 디자인 스터디 목록</a> · 솔 디자인 스터디 · 2026.12.05 세션 정리 · 슬라이드 이미지는 개인 학습용으로 녹화 화면에서 추출했습니다(저작권은 연사와 주최 측에 있습니다).</div></footer>
+{yt.UX_JS}
 </body></html>"""
 
 OUT=os.path.join(ROOT,"sessions/2026-12-05-override-seong-jina")
