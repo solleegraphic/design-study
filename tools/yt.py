@@ -80,7 +80,7 @@ def page(v):
 <section id="tldr"><h2><span class="n">2</span>한눈에 보기</h2>{v['tldr']}</section>
 {secs}
 <section id="gallery"><h2>장면 전체 모아보기 ({v['sb']['ms']//1000}초 간격)</h2>
-<p class="lead">유튜브가 만든 미리보기 이미지(한 장면 320×180)를 시간순으로 모두 모았습니다. 한 장에 {v['sb']['c']*v['sb']['r']}장면({v['sb']['c']*v['sb']['r']*v['sb']['ms']//1000}초)이 들어 있고, 누르면 그 구간이 유튜브에서 열립니다. 해상도가 낮아 작은 글씨는 읽기 어렵습니다.</p>
+<p class="lead">유튜브가 만든 미리보기 이미지(한 장면 {'160×90' if v['sb'].get('L',3)==2 else '320×180'})를 시간순으로 모두 모았습니다. 한 장에 {v['sb']['c']*v['sb']['r']}장면({v['sb']['c']*v['sb']['r']*v['sb']['ms']//1000}초)이 들어 있고, 누르면 그 구간이 유튜브에서 열립니다. 해상도가 낮아 작은 글씨는 읽기 어렵습니다.</p>
 <div class="gallery sb">{gallery(v)}</div></section>
 <section id="gaps"><h2>확인하지 못한 것과 결론이 달라질 조건</h2><div class="card"><ul style="margin:0;padding-left:20px">{v['gaps']}</ul></div></section>
 <section id="sources"><h2>출처</h2><ul class="src">{v['sources']}</ul></section>
