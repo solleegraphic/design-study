@@ -133,68 +133,13 @@ a.fr .sp{display:block;width:100%;aspect-ratio:16/9;border-radius:var(--r2);back
 @media(max-width:640px){.item{grid-template-columns:1fr}}
 footer{padding:48px 0 64px;color:var(--t4);font-size:13px}
 .src li{margin-bottom:6px;font-size:14px}
-/* ── UX: 홈 버튼, 현재 위치, 맨 위로, 이전·다음, 찾기, 모바일 ── */
-html{scroll-padding-top:72px}
-nav.toc .wrap{position:relative;padding-left:0}
-nav.toc a.home{position:sticky;left:0;z-index:1;background:#fff;color:var(--blue2);border-radius:0;padding-left:24px;margin-right:6px}
-nav.toc a.home::after{content:"";position:absolute;left:100%;top:0;bottom:0;width:14px;background:linear-gradient(90deg,#fff,rgba(255,255,255,0));pointer-events:none}
-nav.toc a.home:hover{background:#fff;color:var(--blue);text-decoration:underline}
-nav.toc a.on{background:var(--bluebg);color:var(--blue2)}
-.card>p,.card>ul,.card>ol,.alert li,.tldr .row p{max-width:46em}
-button.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:6;width:48px;height:48px;border:0;border-radius:50%;background:var(--t1);color:#fff;font-size:20px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-button.totop:hover{background:#000}
-button.totop[hidden]{display:none}
-button.exall{display:inline-block;margin:12px 0 0;border:0;border-radius:var(--r3);background:var(--bluebg);color:var(--blue2);font:inherit;font-size:13px;font-weight:600;line-height:20px;padding:8px 14px;cursor:pointer}
-button.exall:hover{background:#fcd9ea}
-nav.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:56px 0 0}
-nav.pn a{display:block;background:var(--bg2);border-radius:var(--r1);padding:16px 20px;color:var(--t1);font-weight:600;line-height:1.45}
-nav.pn a:hover{background:var(--bg3);text-decoration:none}
-nav.pn a small{display:block;font-size:12px;font-weight:600;color:var(--blue2);margin-bottom:4px}
-nav.pn a.nx{text-align:right}
-nav.pn a.hm{grid-column:1/-1;text-align:center;background:var(--bluebg);color:var(--blue2)}
-nav.pn a.hm:hover{background:#fcd9ea}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-/* 허브: 찾기와 연도 */
-.find{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);padding:12px 0;margin:0 0 8px}
-.find input{width:100%;border:1px solid var(--line);border-radius:var(--r2);background:var(--bg2);font:inherit;font-size:16px;color:var(--t1);padding:12px 16px;-webkit-appearance:none;appearance:none}
-.find input:focus{background:#fff;border-color:var(--blue);outline:0}
-.yrs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0}
-.yrs a{white-space:nowrap;font-size:13px;font-weight:600;color:var(--t3);background:var(--fill);border-radius:999px;padding:8px 14px;line-height:18px}
-.yrs a:hover{color:var(--blue2);background:var(--bluebg);text-decoration:none}
-.cnt{font-size:13px;color:var(--t4);margin:8px 2px 0}
-h3.yr{margin:28px 0 10px;font-size:17px;color:var(--t3);scroll-margin-top:24px}
-h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
-.item .sm{display:block;font-size:14px;font-weight:500;color:var(--t2);line-height:1.55;margin-top:4px}
-.item .mt{display:block;font-size:13px;font-weight:500;color:var(--t4);margin-top:4px}
-.item[hidden],h3.yr[hidden]{display:none}
-.item{align-items:start}
-.item .d{padding-top:2px}
-.none{color:var(--t3);padding:24px 4px}
-@media(max-width:640px){
-  .wrap{padding:0 16px}
-  header.hero{padding:32px 0 20px}
-  section{padding:36px 0 4px}
-  h2{font-size:21px}
-  .card{padding:16px 16px}.alert{padding:18px 16px}.key{padding:16px}
-  .tldr .row{padding:16px}
-  nav.toc a{padding:12px 10px}
-  nav.toc a.home{padding-left:16px}
-  .q{grid-template-columns:70px 1fr;gap:8px}
-  .frs{grid-template-columns:repeat(2,1fr)}
-  .gallery.sb{grid-template-columns:1fr}
-  .item{padding:14px 16px;gap:4px}
-  nav.pn{grid-template-columns:1fr}
-  nav.pn a.nx{text-align:left}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="hero"><div class="wrap">
 <p class="kicker"><a href="../../">솔 디자인 스터디</a> · 2022-05-31 · PaTV 라이브 · 101분</p>
 <h1>규정하지 않고, 일단 움직이고, 틈을 남긴다<br><em>몸과 타이포그래피</em> · 안병학</h1>
-<p class="one" style="margin:0 0 14px;font-size:17px;line-height:1.6;font-weight:600;color:var(--t1)"><span style="display:inline-block;font-size:12px;line-height:18px;font-weight:700;color:#fff;background:#f4319c;border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px">한 줄 요약</span>주제를 먼저 규정하지 말고 일단 만들어 보며 달라지는 생각을 붙잡아야 하고, 전시는 관객이 다르게 받아들일 틈을 남겨야 합니다.</p><div class="take" style="margin:0 0 16px;padding:14px 18px;background:#feeaf4;border-radius:12px"><p style="margin:0 0 6px;font-size:13px;line-height:20px;font-weight:700;color:#d6157f">그래픽 디자이너로서 바로 해 볼 3가지</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.55;color:#191f28"><li style="margin:4px 0">주제를 한 문장으로 규정하기 전에 손으로 먼저 만들어 보고 달라진 생각 적기</li><li style="margin:4px 0">작업 설명을 다 채우지 말고 보는 사람이 해석할 틈 한 곳 남기기</li><li style="margin:4px 0">작업 과정을 작은 인쇄물로 묶어 함께할 사람에게 먼저 돌리기</li></ol><p style="margin:8px 0 0;font-size:12px;line-height:18px;color:#6b7684">강연 내용을 바탕으로 정리한 제안입니다. 연사가 직접 권한 말은 아래 본문과 근거에서 확인하세요.</p></div>
 <p class="meta">PaTI 연찬 ‘타이포잔치 회고’ · 2022.5.31(불날) 늦은 5시 · 파주타이포그라피배곳 큰집 영상공작실 · 발표 약 63분 + 묻고 답하기 약 38분 · <a style="color:#c9cdd8" href="https://www.youtube.com/watch?v=KKZQzgAdmBU" target="_blank">유튜브 원본 보기</a></p>
 </div></header>
-<nav class="toc"><div class="wrap"><a class="home" href="../../" aria-label="솔 디자인 스터디 목록으로">← 목록</a><a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#p0">3 주제 받기</a><a href="#p1">4 출판·워크숍</a><a href="#p2">5 구성과 생각</a><a href="#p3">6 전시 둘러보기</a><a href="#p4">7 틈과 큐레이션</a><a href="#p5">8 묻고 답하기</a><a href="#gallery">장면 전체</a><a href="#gaps">확인 못한 것</a><a href="#sources">출처</a></div></nav>
+<nav class="toc"><div class="wrap"><a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#p0">3 주제 받기</a><a href="#p1">4 출판·워크숍</a><a href="#p2">5 구성과 생각</a><a href="#p3">6 전시 둘러보기</a><a href="#p4">7 틈과 큐레이션</a><a href="#p5">8 묻고 답하기</a><a href="#gallery">장면 전체</a><a href="#gaps">확인 못한 것</a><a href="#sources">출처</a></div></nav>
 <main class="wrap">
 <div class="alert" id="limit"><h3>이 페이지가 담은 것과 담지 못한 것</h3><ul>
 <li><span class="badge f">확인됨</span> 이 영상에는 한국어 <b>자동 생성 자막</b>이 있고, 요약은 그 자막(0:26–1:41:12)과 설명란을 바탕으로 했습니다. 발표 전체와 묻고 답하기(유튜브 댓글 질문 포함)를 모두 다뤘습니다.</li>
@@ -246,7 +191,7 @@ h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
 <div class="card"><p class="t">1:28:26–1:35:36</p><h4>Q. 이후 타이포잔치, 그리고 미래</h4><p>2018년 1월부터 <b>조직위원</b>으로 주제·감독 선정에 관여하고 있다고 했습니다. 몸 다음 주제로 <b>사물</b>과 <b>생명</b>을 제안했는데 우연히 채택됐고, 감독이 해석해 풀도록 전권을 주니 관여하지 않고 지켜봤으며 존중한다고 했습니다. 다음 주제는 소리·음악 관련으로 정해졌고 <b>박연주</b> 디자이너가 다음 감독으로 준비 중이라고 밝혔습니다. 페이스북에 지금까지의 타이포잔치를 짧게 정리한 글을 썼다고도 했습니다. 미래에 대해선 ① 1회를 주도한 날개(안상수)가 품었던 <b>동아시아 문자 문화의 가치</b>가 잘 구현되길, ② 대중성·보편성은 물밑에서 노력하되 <b>자유로운 창작의 장</b>으로 관객의 창의성을 자극하길, ③ ‘잔치만 남고 타이포는 없다’는 비판도 있지만 <b>열려 있고 느슨하고 활기찬</b>, 미래 디자이너들이 언제든 참여하는 행사이길 바란다고 했습니다.</p><details class="ev"><summary>근거 · 장면과 자막 (1:28:26–1:35:36)</summary><div class="evb"><div class="frs"><a class="fr" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5340s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M21.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ');background-size:500% 500%;background-position:100.0% 25.0%"></span><span class="cap">1:29:00 · 조직위원 이야기</span></a><a class="fr" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5500s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M22.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ');background-size:500% 500%;background-position:0.0% 0.0%"></span><span class="cap">1:31:40 · 웹사이트 화면</span></a><a class="fr" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5580s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M22.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ');background-size:500% 500%;background-position:75.0% 25.0%"></span><span class="cap">1:33:00 · 미래</span></a></div><p class="src-label">자막 원문 (자동 생성 자막, 오탈자 그대로)</p><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5321s" target="_blank" rel="noopener">▶ 1:28:41</a></span><span class="qx">67개 했으니까 18 년 1월부터 지금까지 이제 조직이 온 누르 대 가</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5398s" target="_blank" rel="noopener">▶ 1:29:58</a></span><span class="qx">되느냐 에 생각에 사실 사물과 생명이 있긴 했어요</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5466s" target="_blank" rel="noopener">▶ 1:31:06</a></span><span class="qx">박연주 디자이너가 다음 감독으로 선정이 되도 지금 사이 자기 준비를 하고 있는 것으로 압니다</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5665s" target="_blank" rel="noopener">▶ 1:34:25</a></span><span class="qx">어 저는 조금 더 데프 잔치가 이렇게 열려 했고 느슨하고 활기차고 또</span></div><p class="note">2021 타이포잔치 주제(자막 ‘생명’)는 ‘거북이와 두루미’로 알려져 있으나 이 페이지에서 직접 확인하지는 않았습니다 <span class="badge x">미확인</span>. 박연주가 감독을 맡은 2023 타이포잔치는 같은 사이트의 <a href="../2023-12-13-park-yeounjoo-typojanchi-2023/">박연주 연찬 페이지</a>에 정리돼 있습니다</p></div></details></div>
 <div class="card"><p class="t">1:35:43–1:41:12</p><h4>Q. 문화적 디자인이 대중에게 와닿으려면? / 마침</h4><p>어려운 문제이고 자신도 쉽지 않다며, 보편적으로는 작업 대상에 대한 <b>이해</b>가 필요하고, 기술적으로 무엇을 하기보다 그 이해를 바탕으로 <b>틈을 좁혀야 할 때 좁히고 넓혀야 할 때 넓히는 균형감</b>이 중요하다고 했습니다. 모든 상황을 맞추긴 어렵지만 균형감을 갖고 있으면 적정선을 찾아갈 수 있다는 것입니다. 진행자는 타이포그래피 세포가 깨어나는 시간이었다고 감사했고, 연사는 PaTI 학생들이 남다르게 보인다며, 초기 졸업생들이 밖에서 열심히 활동하는 걸 보면 좋고 기회가 있을 때 부르고 초대하려 한다고 인사했습니다.</p><details class="ev"><summary>근거 · 장면과 자막 (1:35:43–1:41:12)</summary><div class="evb"><div class="frs"><a class="fr" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5760s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M23.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ');background-size:500% 500%;background-position:25.0% 0.0%"></span><span class="cap">1:36:00 · 학생 질문</span></a><a class="fr" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5880s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M23.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ');background-size:500% 500%;background-position:75.0% 50.0%"></span><span class="cap">1:38:00 · 답변</span></a><a class="fr" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=6030s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M24.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ');background-size:500% 500%;background-position:75.0% 0.0%"></span><span class="cap">1:40:30 · 마침 인사</span></a></div><p class="src-label">자막 원문 (자동 생성 자막, 오탈자 그대로)</p><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5859s" target="_blank" rel="noopener">▶ 1:37:39</a></span><span class="qx">이해가 필요한 것 같죠</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5894s" target="_blank" rel="noopener">▶ 1:38:14</a></span><span class="qx">좁혀야 될 때 좁히고 늘려 대 때리고 이거를 조절할 수 있는 그렇게</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=5900s" target="_blank" rel="noopener">▶ 1:38:20</a></span><span class="qx">균형감 그런게 중요하지 않나 싶습니다</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=6047s" target="_blank" rel="noopener">▶ 1:40:47</a></span><span class="qx">지금 밖에서 뭐 활동하고 이런거 보면 그래 열심히 잘 하고 있는 것 같아요</span></div></div></details></div></section>
 <section id="gallery"><h2>장면 전체 모아보기 (10초 간격)</h2>
-<p class="lead">유튜브가 만든 미리보기 이미지(한 장면 160×90)를 시간순으로 모두 모았습니다. 한 장에 25장면(250초)이 들어 있고, 누르면 그 구간이 유튜브에서 열립니다. 해상도가 낮아 작은 글씨는 읽기 어렵습니다.</p>
+<p class="lead">유튜브가 만든 미리보기 이미지(한 장면 320×180)를 시간순으로 모두 모았습니다. 한 장에 25장면(250초)이 들어 있고, 누르면 그 구간이 유튜브에서 열립니다. 해상도가 낮아 작은 글씨는 읽기 어렵습니다.</p>
 <div class="gallery sb"><a class="g" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=0s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M0.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ" alt="0:00–4:10 장면"><span>0:00 – 4:10</span></a>
 <a class="g" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=250s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M1.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ" alt="4:10–8:20 장면"><span>4:10 – 8:20</span></a>
 <a class="g" href="https://www.youtube.com/watch?v=KKZQzgAdmBU&t=500s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/KKZQzgAdmBU/storyboard3_L2/M2.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj4z9eUBg==&sigh=rs$AOn4CLD2XodQByT9XoqmQCMRejXPcN2PEQ" alt="8:20–12:30 장면"><span>8:20 – 12:30</span></a>
@@ -284,18 +229,5 @@ h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
 <li>기간·장소·총감독·참여 규모·본전시 10개 주제·연계 전시: <a href="https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=16254" target="_blank">문화체육관광부 보도자료</a></li>
 <li>깃발 전시: <a href="https://a-g-i.org/design/typojanchi-2017-mohm" target="_blank">AGI — Typojanchi 2017: Mohm</a></li>
 <li><span class="badge g">추정</span> 검색 결과로만 본 관련 페이지(열어 보지 않음): <a href="https://www.red-dot.org/project/typojanchi-2017-body-typography-01-16207-16207" target="_blank">Red Dot — Typojanchi 2017 포스터</a>, <a href="https://graphis.com/entry/bd449387-fc97-4d64-a13a-0cfc987db078" target="_blank">Graphis — Body &amp; Typography: 3rd Pre-Seminar &amp; Talk</a></li></ul></section>
-<nav class="pn" aria-label="다른 영상"><a class="pv" href="../2022-06-21-kymn-kyungsun-typojanchi-2015/"><small>← 더 최근 영상 · 2022-06-20</small>PaTI 연찬 · 김경선 · 타이포잔치 2015 도시와 타이포그래피 회고</a><a class="nx" href="../2022-05-24-remi-klemensiewicz-objectifying-sound/"><small>더 오래된 영상 → · 2022-05-24</small>PaTI 연찬 · 해미 클레멘세비츠 · 소리의 대상화</a><a class="hm" href="../../">솔 디자인 스터디 목록으로</a></nav>
 </main><footer><div class="wrap"><a href="../../">← 솔 디자인 스터디 목록</a> · 영상·장면 이미지의 저작권은 PaTI(PaTV)와 연사에게 있습니다. 개인 학습용 정리입니다.</div></footer>
-<script>(function(){var d=document,nav=d.querySelector('nav.toc .wrap');
-var b=d.createElement('button');b.className='totop';b.type='button';b.setAttribute('aria-label','맨 위로');b.title='맨 위로';b.textContent='↑';b.hidden=true;d.body.appendChild(b);
-b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
-window.addEventListener('scroll',function(){b.hidden=window.scrollY<600},{passive:true});
-var ev=d.querySelectorAll('details.ev'),lim=d.getElementById('limit');
-if(ev.length&&lim){var x=d.createElement('button'),op=false;x.className='exall';x.type='button';x.textContent='근거 모두 펼치기';
-x.onclick=function(){op=!op;ev.forEach(function(e){e.open=op});x.textContent=op?'근거 모두 접기':'근거 모두 펼치기'};lim.appendChild(x)}
-if(nav&&'IntersectionObserver' in window){var L={},cur;nav.querySelectorAll('a[href^="#"]').forEach(function(a){L[a.getAttribute('href').slice(1)]=a});
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=L[e.target.id];if(!a||a===cur)return;
-if(cur)cur.classList.remove('on');a.classList.add('on');cur=a;nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.clientWidth/2,behavior:'smooth'})})},{rootMargin:'-15% 0px -75% 0px'});
-Object.keys(L).forEach(function(id){var t=d.getElementById(id);if(t)io.observe(t)})}
-})();</script>
 </body></html>

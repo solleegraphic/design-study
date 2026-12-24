@@ -133,68 +133,13 @@ a.fr .sp{display:block;width:100%;aspect-ratio:16/9;border-radius:var(--r2);back
 @media(max-width:640px){.item{grid-template-columns:1fr}}
 footer{padding:48px 0 64px;color:var(--t4);font-size:13px}
 .src li{margin-bottom:6px;font-size:14px}
-/* ── UX: 홈 버튼, 현재 위치, 맨 위로, 이전·다음, 찾기, 모바일 ── */
-html{scroll-padding-top:72px}
-nav.toc .wrap{position:relative;padding-left:0}
-nav.toc a.home{position:sticky;left:0;z-index:1;background:#fff;color:var(--blue2);border-radius:0;padding-left:24px;margin-right:6px}
-nav.toc a.home::after{content:"";position:absolute;left:100%;top:0;bottom:0;width:14px;background:linear-gradient(90deg,#fff,rgba(255,255,255,0));pointer-events:none}
-nav.toc a.home:hover{background:#fff;color:var(--blue);text-decoration:underline}
-nav.toc a.on{background:var(--bluebg);color:var(--blue2)}
-.card>p,.card>ul,.card>ol,.alert li,.tldr .row p{max-width:46em}
-button.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:6;width:48px;height:48px;border:0;border-radius:50%;background:var(--t1);color:#fff;font-size:20px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-button.totop:hover{background:#000}
-button.totop[hidden]{display:none}
-button.exall{display:inline-block;margin:12px 0 0;border:0;border-radius:var(--r3);background:var(--bluebg);color:var(--blue2);font:inherit;font-size:13px;font-weight:600;line-height:20px;padding:8px 14px;cursor:pointer}
-button.exall:hover{background:#fcd9ea}
-nav.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:56px 0 0}
-nav.pn a{display:block;background:var(--bg2);border-radius:var(--r1);padding:16px 20px;color:var(--t1);font-weight:600;line-height:1.45}
-nav.pn a:hover{background:var(--bg3);text-decoration:none}
-nav.pn a small{display:block;font-size:12px;font-weight:600;color:var(--blue2);margin-bottom:4px}
-nav.pn a.nx{text-align:right}
-nav.pn a.hm{grid-column:1/-1;text-align:center;background:var(--bluebg);color:var(--blue2)}
-nav.pn a.hm:hover{background:#fcd9ea}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-/* 허브: 찾기와 연도 */
-.find{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);padding:12px 0;margin:0 0 8px}
-.find input{width:100%;border:1px solid var(--line);border-radius:var(--r2);background:var(--bg2);font:inherit;font-size:16px;color:var(--t1);padding:12px 16px;-webkit-appearance:none;appearance:none}
-.find input:focus{background:#fff;border-color:var(--blue);outline:0}
-.yrs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0}
-.yrs a{white-space:nowrap;font-size:13px;font-weight:600;color:var(--t3);background:var(--fill);border-radius:999px;padding:8px 14px;line-height:18px}
-.yrs a:hover{color:var(--blue2);background:var(--bluebg);text-decoration:none}
-.cnt{font-size:13px;color:var(--t4);margin:8px 2px 0}
-h3.yr{margin:28px 0 10px;font-size:17px;color:var(--t3);scroll-margin-top:24px}
-h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
-.item .sm{display:block;font-size:14px;font-weight:500;color:var(--t2);line-height:1.55;margin-top:4px}
-.item .mt{display:block;font-size:13px;font-weight:500;color:var(--t4);margin-top:4px}
-.item[hidden],h3.yr[hidden]{display:none}
-.item{align-items:start}
-.item .d{padding-top:2px}
-.none{color:var(--t3);padding:24px 4px}
-@media(max-width:640px){
-  .wrap{padding:0 16px}
-  header.hero{padding:32px 0 20px}
-  section{padding:36px 0 4px}
-  h2{font-size:21px}
-  .card{padding:16px 16px}.alert{padding:18px 16px}.key{padding:16px}
-  .tldr .row{padding:16px}
-  nav.toc a{padding:12px 10px}
-  nav.toc a.home{padding-left:16px}
-  .q{grid-template-columns:70px 1fr;gap:8px}
-  .frs{grid-template-columns:repeat(2,1fr)}
-  .gallery.sb{grid-template-columns:1fr}
-  .item{padding:14px 16px;gap:4px}
-  nav.pn{grid-template-columns:1fr}
-  nav.pn a.nx{text-align:left}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="hero"><div class="wrap">
 <p class="kicker"><a href="../../">솔 디자인 스터디</a> · 2021-10-21 · PaTV 라이브 · 119분</p>
 <h1>사람을 닮은 글자, 살아 있는 생명체처럼<br><em>크메르 글자</em> · 노성일(봉식)</h1>
-<p class="one" style="margin:0 0 14px;font-size:17px;line-height:1.6;font-weight:600;color:var(--t1)"><span style="display:inline-block;font-size:12px;line-height:18px;font-weight:700;color:#fff;background:#f4319c;border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px">한 줄 요약</span>크메르 글자가 둥근 것은 팜잎에 철필로 새기던 방식 때문이며, 낯선 글자를 공부하면 다양성과 유연함, 세계를 이해하는 도구를 얻습니다.</p><div class="take" style="margin:0 0 16px;padding:14px 18px;background:#feeaf4;border-radius:12px"><p style="margin:0 0 6px;font-size:13px;line-height:20px;font-weight:700;color:#d6157f">그래픽 디자이너로서 바로 해 볼 3가지</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.55;color:#191f28"><li style="margin:4px 0">낯선 문자 하나를 골라 열 글자를 따라 쓰며 획의 방향과 도구를 짐작하기</li><li style="margin:4px 0">도구를 바꿔(붓, 펜, 뾰족한 것) 같은 글자가 어떻게 달라지는지 보기</li><li style="margin:4px 0">다국어 작업을 맡으면 그 글자의 뜻과 쓰는 순서부터 찾아보기</li></ol><p style="margin:8px 0 0;font-size:12px;line-height:18px;color:#6b7684">강연 내용을 바탕으로 정리한 제안입니다. 연사가 직접 권한 말은 아래 본문과 근거에서 확인하세요.</p></div>
 <p class="meta">PaTI 연찬 ‘글자론’ 4차시 · 2021.10.21(나무날) 10시 · 파주타이포그라피배곳 5층 영상스튜디오 · 유튜브 생중계 수업 · 강연 약 90분 + 묻고 답하기 약 20분 · <a style="color:#c9cdd8" href="https://www.youtube.com/watch?v=qqS2HPp07gg" target="_blank">유튜브 원본 보기</a></p>
 </div></header>
-<nav class="toc"><div class="wrap"><a class="home" href="../../" aria-label="솔 디자인 스터디 목록으로">← 목록</a><a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#p0">3 들어가며</a><a href="#p1">4 탄생</a><a href="#p2">5 성장</a><a href="#p3">6 위기</a><a href="#p4">7 현대</a><a href="#p5">8 정신</a><a href="#p6">9 글자 공부</a><a href="#p7">10 묻고 답하기</a><a href="#gallery">장면 전체</a><a href="#gaps">확인 못한 것</a><a href="#sources">출처</a></div></nav>
+<nav class="toc"><div class="wrap"><a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#p0">3 들어가며</a><a href="#p1">4 탄생</a><a href="#p2">5 성장</a><a href="#p3">6 위기</a><a href="#p4">7 현대</a><a href="#p5">8 정신</a><a href="#p6">9 글자 공부</a><a href="#p7">10 묻고 답하기</a><a href="#gallery">장면 전체</a><a href="#gaps">확인 못한 것</a><a href="#sources">출처</a></div></nav>
 <main class="wrap">
 <div class="alert" id="limit"><h3>이 페이지가 담은 것과 담지 못한 것</h3><ul>
 <li><span class="badge f">확인됨</span> 이 영상에는 한국어 <b>자동 생성 자막</b>이 있고, 요약은 그 자막(0:11–1:59:18)과 설명란을 바탕으로 했습니다. 강연 전체와 묻고 답하기를 모두 다뤘습니다.</li>
@@ -249,7 +194,7 @@ h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
 <div class="card"><p class="t">1:52:58–1:56:49</p><h4>Q. 아이들은 어떻게 배우나? / 다른 문화권을 연구할 때 중심에 두는 것은?</h4><p>예전엔 <b>절이 어린이집·교육기관</b> 역할을 해 스님에게 글자를 배웠고, (흙 21·물 12에 맞춰) 일정 나이에 절에서 지내는 문화도 있었다고 했습니다. 지금은 학교로 넘어갔지만 지방은 교사·시설이 부족해 오전·오후반으로 나누고, 교사 월급이 낮아 <b>과외</b>로 더 벌다 보니 공교육이 소홀해지는 구조라 개선이 필요하다고 했습니다. 연구의 중심에 대해선 <b>주변부</b>라고 답했습니다. 디자이너들이 중심부의 멋있는 이야기를 하지만 자신은 주변부의 이야기와 사람들의 삶이 더 흥미롭고, 캄보디아·동남아는 디자인계와 세계 모두에서 주목받지 못하기에 오히려 재밌다고 했습니다.</p><details class="ev"><summary>근거 · 장면과 자막 (1:52:58–1:56:49)</summary><div class="evb"><div class="frs"><a class="fr" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=6810s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/qqS2HPp07gg/storyboard3_L2/M27.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiqusOLBg==&sigh=rs$AOn4CLBXzbUNSkcugh5OGqik_HxmEsPC3g');background-size:500% 500%;background-position:25.0% 25.0%"></span><span class="cap">1:53:30 · 배우미 질문</span></a><a class="fr" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=6950s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/qqS2HPp07gg/storyboard3_L2/M27.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiqusOLBg==&sigh=rs$AOn4CLBXzbUNSkcugh5OGqik_HxmEsPC3g');background-size:500% 500%;background-position:0.0% 100.0%"></span><span class="cap">1:55:50 · 주변부 이야기</span></a></div><p class="src-label">자막 원문 (자동 생성 자막, 오탈자 그대로)</p><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=6833s" target="_blank" rel="noopener">▶ 1:53:53</a></span><span class="qx">어 어린이집 같은 역할을 절에서 하거든요</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=6911s" target="_blank" rel="noopener">▶ 1:55:11</a></span><span class="qx">공교육이 지원이 많이 없어서 그 선생님들이 월급 만으로는 사람에게 조금 힘든 구조 해요</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=6950s" target="_blank" rel="noopener">▶ 1:55:50</a></span><span class="qx">제가 컨텐츠를 만드는 사람으로서 제 중요한 것은 제가 관심있게 보는 영역은 주변부의 약 이거든요</span></div></div></details></div>
 <div class="card"><p class="t">1:56:49–1:59:18</p><h4>마무리 — 세계사적 안목</h4><p>진행자가 수업을 정리했습니다. 글자론을 처음 열 때 라틴 알파벳이나 훈민정음에 그치지 않고 <b>세계사적 안목</b>을 갖게 하자고 계획했는데, 4차시 크메르 글자가 그 목적에 딱 맞았다고 했습니다. ‘발견’, ‘인도차이나’라는 표현이 맞는지 다시 생각해 보게 됐고, 낯선 문자를 소개하는 콘텐츠 개발자·북 디자이너가 있으니 관심의 폭을 넓히자고 했습니다. 다음 차시는 훈민정음을 다루며 날개 집에서 대면으로 만나고, 활동지 스캔을 올려 달라고 안내했습니다.</p><details class="ev"><summary>근거 · 장면과 자막 (1:56:49–1:59:18)</summary><div class="evb"><div class="frs"><a class="fr" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=7030s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/qqS2HPp07gg/storyboard3_L2/M28.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiqusOLBg==&sigh=rs$AOn4CLBXzbUNSkcugh5OGqik_HxmEsPC3g');background-size:500% 500%;background-position:75.0% 0.0%"></span><span class="cap">1:57:10 · 진행자 정리</span></a><a class="fr" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=7130s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/qqS2HPp07gg/storyboard3_L2/M28.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiqusOLBg==&sigh=rs$AOn4CLBXzbUNSkcugh5OGqik_HxmEsPC3g');background-size:500% 500%;background-position:75.0% 50.0%"></span><span class="cap">1:58:50 · 다음 차시 안내</span></a></div><p class="src-label">자막 원문 (자동 생성 자막, 오탈자 그대로)</p><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=7049s" target="_blank" rel="noopener">▶ 1:57:29</a></span><span class="qx">글자로 늘 처음 개설할 때 계획했던 것처럼 우리가 라틴 알파벳이나 한글 특히 훈민정음을 공부하는 데에 그치지</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=7083s" target="_blank" rel="noopener">▶ 1:58:03</a></span><span class="qx">라고 불리는 그런 지역에 대해서 또 다른 관점을 학질 수 있게 되었는데요 과연 발견 이라는 표현이 맞는지</span></div></div></details></div></section>
 <section id="gallery"><h2>장면 전체 모아보기 (10초 간격)</h2>
-<p class="lead">유튜브가 만든 미리보기 이미지(한 장면 160×90)를 시간순으로 모두 모았습니다. 한 장에 25장면(250초)이 들어 있고, 누르면 그 구간이 유튜브에서 열립니다. 해상도가 낮아 작은 글씨는 읽기 어렵습니다.</p>
+<p class="lead">유튜브가 만든 미리보기 이미지(한 장면 320×180)를 시간순으로 모두 모았습니다. 한 장에 25장면(250초)이 들어 있고, 누르면 그 구간이 유튜브에서 열립니다. 해상도가 낮아 작은 글씨는 읽기 어렵습니다.</p>
 <div class="gallery sb"><a class="g" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=0s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/qqS2HPp07gg/storyboard3_L2/M0.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiqusOLBg==&sigh=rs$AOn4CLBXzbUNSkcugh5OGqik_HxmEsPC3g" alt="0:00–4:10 장면"><span>0:00 – 4:10</span></a>
 <a class="g" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=250s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/qqS2HPp07gg/storyboard3_L2/M1.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiqusOLBg==&sigh=rs$AOn4CLBXzbUNSkcugh5OGqik_HxmEsPC3g" alt="4:10–8:20 장면"><span>4:10 – 8:20</span></a>
 <a class="g" href="https://www.youtube.com/watch?v=qqS2HPp07gg&t=500s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/qqS2HPp07gg/storyboard3_L2/M2.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiqusOLBg==&sigh=rs$AOn4CLBXzbUNSkcugh5OGqik_HxmEsPC3g" alt="8:20–12:30 장면"><span>8:20 – 12:30</span></a>
@@ -290,18 +235,5 @@ h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
 <li>『크메르 문자 기행』 서지(출간일·쪽수·ISBN): <a href="https://librairie.coreenne.fr/en/products/154633" target="_blank">Librairie Coréenne — A Journey Through Khmer Script</a></li>
 <li>소장각·저서 목록·『미얀마 8요일력』 수상: <a href="https://www.sandollcloud.com/font-recommendations/article/298" target="_blank">산돌 — 소장각 노성일 인터뷰</a></li>
 <li>대학원 졸업 논문·첫 책·출간 방향: <a href="https://www.harpersbazaar.co.kr/article/1905385" target="_blank">하퍼스 바자 코리아</a></li></ul></section>
-<nav class="pn" aria-label="다른 영상"><a class="pv" href="../2021-10-26-jeon-eunkyung-design-entrepreneurship/"><small>← 더 최근 영상 · 2021-10-26</small>PaTI 연찬 · 전은경 · 오늘과 내일의 디자인, 그리고 앙트프리너십</a><a class="nx" href="../2021-10-19-choi-hansil-our-words-and-hangul/"><small>더 오래된 영상 → · 2021-10-19</small>PaTI 연찬 · 최한실 · 우리말.겨레말.그리고.한글</a><a class="hm" href="../../">솔 디자인 스터디 목록으로</a></nav>
 </main><footer><div class="wrap"><a href="../../">← 솔 디자인 스터디 목록</a> · 영상·장면 이미지의 저작권은 PaTI(PaTV)와 연사에게 있습니다. 개인 학습용 정리입니다.</div></footer>
-<script>(function(){var d=document,nav=d.querySelector('nav.toc .wrap');
-var b=d.createElement('button');b.className='totop';b.type='button';b.setAttribute('aria-label','맨 위로');b.title='맨 위로';b.textContent='↑';b.hidden=true;d.body.appendChild(b);
-b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
-window.addEventListener('scroll',function(){b.hidden=window.scrollY<600},{passive:true});
-var ev=d.querySelectorAll('details.ev'),lim=d.getElementById('limit');
-if(ev.length&&lim){var x=d.createElement('button'),op=false;x.className='exall';x.type='button';x.textContent='근거 모두 펼치기';
-x.onclick=function(){op=!op;ev.forEach(function(e){e.open=op});x.textContent=op?'근거 모두 접기':'근거 모두 펼치기'};lim.appendChild(x)}
-if(nav&&'IntersectionObserver' in window){var L={},cur;nav.querySelectorAll('a[href^="#"]').forEach(function(a){L[a.getAttribute('href').slice(1)]=a});
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=L[e.target.id];if(!a||a===cur)return;
-if(cur)cur.classList.remove('on');a.classList.add('on');cur=a;nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.clientWidth/2,behavior:'smooth'})})},{rootMargin:'-15% 0px -75% 0px'});
-Object.keys(L).forEach(function(id){var t=d.getElementById(id);if(t)io.observe(t)})}
-})();</script>
 </body></html>

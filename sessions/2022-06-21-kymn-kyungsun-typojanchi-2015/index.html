@@ -133,68 +133,13 @@ a.fr .sp{display:block;width:100%;aspect-ratio:16/9;border-radius:var(--r2);back
 @media(max-width:640px){.item{grid-template-columns:1fr}}
 footer{padding:48px 0 64px;color:var(--t4);font-size:13px}
 .src li{margin-bottom:6px;font-size:14px}
-/* ── UX: 홈 버튼, 현재 위치, 맨 위로, 이전·다음, 찾기, 모바일 ── */
-html{scroll-padding-top:72px}
-nav.toc .wrap{position:relative;padding-left:0}
-nav.toc a.home{position:sticky;left:0;z-index:1;background:#fff;color:var(--blue2);border-radius:0;padding-left:24px;margin-right:6px}
-nav.toc a.home::after{content:"";position:absolute;left:100%;top:0;bottom:0;width:14px;background:linear-gradient(90deg,#fff,rgba(255,255,255,0));pointer-events:none}
-nav.toc a.home:hover{background:#fff;color:var(--blue);text-decoration:underline}
-nav.toc a.on{background:var(--bluebg);color:var(--blue2)}
-.card>p,.card>ul,.card>ol,.alert li,.tldr .row p{max-width:46em}
-button.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:6;width:48px;height:48px;border:0;border-radius:50%;background:var(--t1);color:#fff;font-size:20px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-button.totop:hover{background:#000}
-button.totop[hidden]{display:none}
-button.exall{display:inline-block;margin:12px 0 0;border:0;border-radius:var(--r3);background:var(--bluebg);color:var(--blue2);font:inherit;font-size:13px;font-weight:600;line-height:20px;padding:8px 14px;cursor:pointer}
-button.exall:hover{background:#fcd9ea}
-nav.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:56px 0 0}
-nav.pn a{display:block;background:var(--bg2);border-radius:var(--r1);padding:16px 20px;color:var(--t1);font-weight:600;line-height:1.45}
-nav.pn a:hover{background:var(--bg3);text-decoration:none}
-nav.pn a small{display:block;font-size:12px;font-weight:600;color:var(--blue2);margin-bottom:4px}
-nav.pn a.nx{text-align:right}
-nav.pn a.hm{grid-column:1/-1;text-align:center;background:var(--bluebg);color:var(--blue2)}
-nav.pn a.hm:hover{background:#fcd9ea}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-/* 허브: 찾기와 연도 */
-.find{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);padding:12px 0;margin:0 0 8px}
-.find input{width:100%;border:1px solid var(--line);border-radius:var(--r2);background:var(--bg2);font:inherit;font-size:16px;color:var(--t1);padding:12px 16px;-webkit-appearance:none;appearance:none}
-.find input:focus{background:#fff;border-color:var(--blue);outline:0}
-.yrs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0}
-.yrs a{white-space:nowrap;font-size:13px;font-weight:600;color:var(--t3);background:var(--fill);border-radius:999px;padding:8px 14px;line-height:18px}
-.yrs a:hover{color:var(--blue2);background:var(--bluebg);text-decoration:none}
-.cnt{font-size:13px;color:var(--t4);margin:8px 2px 0}
-h3.yr{margin:28px 0 10px;font-size:17px;color:var(--t3);scroll-margin-top:24px}
-h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
-.item .sm{display:block;font-size:14px;font-weight:500;color:var(--t2);line-height:1.55;margin-top:4px}
-.item .mt{display:block;font-size:13px;font-weight:500;color:var(--t4);margin-top:4px}
-.item[hidden],h3.yr[hidden]{display:none}
-.item{align-items:start}
-.item .d{padding-top:2px}
-.none{color:var(--t3);padding:24px 4px}
-@media(max-width:640px){
-  .wrap{padding:0 16px}
-  header.hero{padding:32px 0 20px}
-  section{padding:36px 0 4px}
-  h2{font-size:21px}
-  .card{padding:16px 16px}.alert{padding:18px 16px}.key{padding:16px}
-  .tldr .row{padding:16px}
-  nav.toc a{padding:12px 10px}
-  nav.toc a.home{padding-left:16px}
-  .q{grid-template-columns:70px 1fr;gap:8px}
-  .frs{grid-template-columns:repeat(2,1fr)}
-  .gallery.sb{grid-template-columns:1fr}
-  .item{padding:14px 16px;gap:4px}
-  nav.pn{grid-template-columns:1fr}
-  nav.pn a.nx{text-align:left}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="hero"><div class="wrap">
 <p class="kicker"><a href="../../">솔 디자인 스터디</a> · 2022-06-21 · PaTV 라이브 · 100분</p>
 <h1>모음이 빠져도 도시는 읽힌다<br><em>C( )T( ) 도시와 타이포그래피</em> · 김경선</h1>
-<p class="one" style="margin:0 0 14px;font-size:17px;line-height:1.6;font-weight:600;color:var(--t1)"><span style="display:inline-block;font-size:12px;line-height:18px;font-weight:700;color:#fff;background:#f4319c;border-radius:6px;padding:2px 8px;margin-right:8px;vertical-align:2px">한 줄 요약</span>CITY에서 모음을 빼도 읽히듯 도시는 글자로 읽히며, 사라져 가는 이름 없는 손의 간판과 레터링이 도시마다 다른 인상을 만듭니다.</p><div class="take" style="margin:0 0 16px;padding:14px 18px;background:#feeaf4;border-radius:12px"><p style="margin:0 0 6px;font-size:13px;line-height:20px;font-weight:700;color:#d6157f">그래픽 디자이너로서 바로 해 볼 3가지</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.55;color:#191f28"><li style="margin:4px 0">동네를 걸으며 손으로 쓴 간판과 레터링 열 개를 사진으로 모으기</li><li style="margin:4px 0">단어에서 글자 몇 개를 빼도 읽히는지 시험해 로고·제목 아이디어로 쓰기</li><li style="margin:4px 0">내가 사는 도시의 인상을 포스터 한 장으로 옮겨 보기</li></ol><p style="margin:8px 0 0;font-size:12px;line-height:18px;color:#6b7684">강연 내용을 바탕으로 정리한 제안입니다. 연사가 직접 권한 말은 아래 본문과 근거에서 확인하세요.</p></div>
 <p class="meta">PaTI 연찬 ‘타이포잔치 회고’ · 2022.6.21(불날) 늦은 2시 · 파주타이포그라피배곳 큰집 영상공작실 · 발표 약 76분 + 묻고 답하기 약 23분 · <a style="color:#c9cdd8" href="https://www.youtube.com/watch?v=WusmEDBvFaI" target="_blank">유튜브 원본 보기</a></p>
 </div></header>
-<nav class="toc"><div class="wrap"><a class="home" href="../../" aria-label="솔 디자인 스터디 목록으로">← 목록</a><a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#p0">3 도시의 글자</a><a href="#p1">4 제목·아이덴티티</a><a href="#p2">5 프리비엔날레</a><a href="#p3">6 본전시</a><a href="#p4">7 묻고 답하기</a><a href="#gallery">장면 전체</a><a href="#gaps">확인 못한 것</a><a href="#sources">출처</a></div></nav>
+<nav class="toc"><div class="wrap"><a href="#limit">⚠ 자료 범위</a><a href="#speaker">1 연사</a><a href="#tldr">2 한눈에</a><a href="#p0">3 도시의 글자</a><a href="#p1">4 제목·아이덴티티</a><a href="#p2">5 프리비엔날레</a><a href="#p3">6 본전시</a><a href="#p4">7 묻고 답하기</a><a href="#gallery">장면 전체</a><a href="#gaps">확인 못한 것</a><a href="#sources">출처</a></div></nav>
 <main class="wrap">
 <div class="alert" id="limit"><h3>이 페이지가 담은 것과 담지 못한 것</h3><ul>
 <li><span class="badge f">확인됨</span> 이 영상에는 한국어 <b>자동 생성 자막</b>이 있고, 요약은 그 자막(0:08–1:40:43)과 설명란을 바탕으로 했습니다. 발표 전체와 묻고 답하기를 모두 다뤘습니다. 설명란의 날짜는 2022.6.21이고, 사이트 영상 목록에는 2022-06-20(업로드 날짜로 보임 <span class="badge g">추정</span>)으로 되어 있습니다.</li>
@@ -247,7 +192,7 @@ h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
 <div class="card"><p class="t">1:31:13–1:36:30</p><h4>Q. 디자이너 관점의 버스 투어는 어땠나?</h4><p>솔직히 <b>기대만큼 재미있지는 않았다</b>고 했습니다. 전문 가이드가 아니라서인데, 건축 기자였던 첫 진행자는 대중을 향한 글을 쓰던 사람이라 최초의 주상복합 이야기 등을 섞어 재밌었지만, 다른 투어는 메시지가 잘 들리지 않거나 너무 건축·전문적이었다고 했습니다. 기대한 것은 와이너리 투어나 셜록 홈스 투어처럼 <b>도시의 글자를 중심으로 한 테마 투어</b>(이 간판은 누가 디자인했고 무엇으로 바뀌었는지 등)였고, 외국인에겐 DMZ 투어가 인기라는 점에서 시위 현장·철거 현장 같은 도시 문자 투어도 생각했다고 했습니다.</p><details class="ev"><summary>근거 · 장면과 자막 (1:31:13–1:36:30)</summary><div class="evb"><div class="frs"><a class="fr" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5520s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/WusmEDBvFaI/storyboard3_L2/M22.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgja1MWVBg==&sigh=rs$AOn4CLDEzGB8P0ZDopr9jpcWWg-gmuQaxA');background-size:500% 500%;background-position:50.0% 0.0%"></span><span class="cap">1:32:00 · 답변</span></a><a class="fr" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5680s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/WusmEDBvFaI/storyboard3_L2/M22.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgja1MWVBg==&sigh=rs$AOn4CLDEzGB8P0ZDopr9jpcWWg-gmuQaxA');background-size:500% 500%;background-position:75.0% 75.0%"></span><span class="cap">1:34:40 · 답변</span></a></div><p class="src-label">자막 원문 (자동 생성 자막, 오탈자 그대로)</p><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5511s" target="_blank" rel="noopener">▶ 1:31:51</a></span><span class="qx">예 사실은 실제로 실제로 투어 할 때는 기대 만큼 재미있지는 않았어요</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5679s" target="_blank" rel="noopener">▶ 1:34:39</a></span><span class="qx">하루짜리 위로 것처럼 도시의 문자를 중심으로 한 투어</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5735s" target="_blank" rel="noopener">▶ 1:35:35</a></span><span class="qx">걸맞게 보니까 의외로 dm 제 투어가 꽤 인기가 많다 그래요</span></div></div></details></div>
 <div class="card"><p class="t">1:36:31–1:40:43</p><h4>Q. 덜어내야 했던 것은? / 마지막 말</h4><p>덜어내기보다 <b>더 채우고 확장하고 싶었다</b>고 했습니다. 서울역 앞 시위·농성 같은 현장과 연결하고 싶었고, 에어비앤비와 협업해 책방에서 하루 자기, 아이웨이웨이의 언론 탄압 관련 작업을 상징적으로 입구에 두기, 오프닝 때 배달의민족으로 주문해 오토바이 수십 대가 몰려오는 해프닝 등을 구상했지만 여건상 못 했다고 했습니다. 마지막으로 PaTI가 타이포잔치를 <b>아카이빙</b>하는 것이 다음 감독·큐레이터에게 좋은 자료가 되길 바란다며, 7년간 버리지 못하고 모아 온 책과 자료를 PaTI에 기증하겠다고 했습니다.</p><details class="ev"><summary>근거 · 장면과 자막 (1:36:31–1:40:43)</summary><div class="evb"><div class="frs"><a class="fr" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5850s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/WusmEDBvFaI/storyboard3_L2/M23.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgja1MWVBg==&sigh=rs$AOn4CLDEzGB8P0ZDopr9jpcWWg-gmuQaxA');background-size:500% 500%;background-position:0.0% 50.0%"></span><span class="cap">1:37:30 · 답변</span></a><a class="fr" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=6020s" target="_blank" rel="noopener"><span class="sp" style="background-image:url('https://i.ytimg.com/sb/WusmEDBvFaI/storyboard3_L2/M24.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgja1MWVBg==&sigh=rs$AOn4CLDEzGB8P0ZDopr9jpcWWg-gmuQaxA');background-size:500% 500%;background-position:50.0% 0.0%"></span><span class="cap">1:40:20 · 마침 인사</span></a></div><p class="src-label">자막 원문 (자동 생성 자막, 오탈자 그대로)</p><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5820s" target="_blank" rel="noopener">▶ 1:37:00</a></span><span class="qx">채우려면 더 채워서 더 확장해 보고 싶었고</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5858s" target="_blank" rel="noopener">▶ 1:37:38</a></span><span class="qx">뭐 더 많은 협업 뭐 1 이면 제가 에어비앤비 랑 눈물을 한번 해 보려고 했고</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=5924s" target="_blank" rel="noopener">▶ 1:38:44</a></span><span class="qx">따라했는데 덜어 내고 싶은 거 보다는 더 하고 싶었던 게 있었던 것 같네요</span></div><div class="q"><span class="qt"><a class="ts" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=6030s" target="_blank" rel="noopener">▶ 1:40:30</a></span><span class="qx">어쨌든 텔포 파트에 좀더 가 기증하고 여러분들 많이 보실 수 있는 게 이어 되었으면 좋겠어요</span></div></div></details></div></section>
 <section id="gallery"><h2>장면 전체 모아보기 (10초 간격)</h2>
-<p class="lead">유튜브가 만든 미리보기 이미지(한 장면 160×90)를 시간순으로 모두 모았습니다. 한 장에 25장면(250초)이 들어 있고, 누르면 그 구간이 유튜브에서 열립니다. 해상도가 낮아 작은 글씨는 읽기 어렵습니다.</p>
+<p class="lead">유튜브가 만든 미리보기 이미지(한 장면 320×180)를 시간순으로 모두 모았습니다. 한 장에 25장면(250초)이 들어 있고, 누르면 그 구간이 유튜브에서 열립니다. 해상도가 낮아 작은 글씨는 읽기 어렵습니다.</p>
 <div class="gallery sb"><a class="g" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=0s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/WusmEDBvFaI/storyboard3_L2/M0.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgja1MWVBg==&sigh=rs$AOn4CLDEzGB8P0ZDopr9jpcWWg-gmuQaxA" alt="0:00–4:10 장면"><span>0:00 – 4:10</span></a>
 <a class="g" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=250s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/WusmEDBvFaI/storyboard3_L2/M1.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgja1MWVBg==&sigh=rs$AOn4CLDEzGB8P0ZDopr9jpcWWg-gmuQaxA" alt="4:10–8:20 장면"><span>4:10 – 8:20</span></a>
 <a class="g" href="https://www.youtube.com/watch?v=WusmEDBvFaI&t=500s" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/sb/WusmEDBvFaI/storyboard3_L2/M2.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgja1MWVBg==&sigh=rs$AOn4CLDEzGB8P0ZDopr9jpcWWg-gmuQaxA" alt="8:20–12:30 장면"><span>8:20 – 12:30</span></a>
@@ -288,18 +233,5 @@ h3.yr small{font-size:13px;font-weight:600;color:var(--t4);margin-left:6px}
 <li>쇼너시의 글: <a href="https://designobserver.com/article.php?id=39110" target="_blank">Design Observer — Adrian Shaughnessy</a></li>
 <li>김경선 종가 문장 작업: <a href="https://futurechosun.com/archives/tag/김경선" target="_blank">더나은미래 — 김경선 태그</a></li>
 <li><span class="badge g">추정</span> 검색 결과로만 본 관련 페이지(열어 보지 않음): <a href="https://www.r2design.pt/projects/futuro-typojanchi-r2design/" target="_blank">R2 — Futuro</a>, <a href="https://catherinegriffiths.co.nz/03-constructed-projected.html" target="_blank">Catherine Griffiths</a>, <a href="https://red-dot.org/ko/project/seoul-welcomes-you-14580" target="_blank">Red Dot — Seoul Welcomes You</a></li></ul></section>
-<nav class="pn" aria-label="다른 영상"><a class="pv" href="../2022-07-05-jin-park-typojanchi-2019/"><small>← 더 최근 영상 · 2022-07-04</small>PaTI 연찬 · 진달래&amp;박우혁 · 타이포잔치 2019 타이포그래피와 사물 회고</a><a class="nx" href="../2022-05-31-ahn-byunghak-typojanchi-2017/"><small>더 오래된 영상 → · 2022-05-31</small>PaTI 연찬 · 안병학 · 타이포잔치 2017 몸과 타이포그래피 회고</a><a class="hm" href="../../">솔 디자인 스터디 목록으로</a></nav>
 </main><footer><div class="wrap"><a href="../../">← 솔 디자인 스터디 목록</a> · 영상·장면 이미지의 저작권은 PaTI(PaTV)와 연사에게 있습니다. 개인 학습용 정리입니다.</div></footer>
-<script>(function(){var d=document,nav=d.querySelector('nav.toc .wrap');
-var b=d.createElement('button');b.className='totop';b.type='button';b.setAttribute('aria-label','맨 위로');b.title='맨 위로';b.textContent='↑';b.hidden=true;d.body.appendChild(b);
-b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
-window.addEventListener('scroll',function(){b.hidden=window.scrollY<600},{passive:true});
-var ev=d.querySelectorAll('details.ev'),lim=d.getElementById('limit');
-if(ev.length&&lim){var x=d.createElement('button'),op=false;x.className='exall';x.type='button';x.textContent='근거 모두 펼치기';
-x.onclick=function(){op=!op;ev.forEach(function(e){e.open=op});x.textContent=op?'근거 모두 접기':'근거 모두 펼치기'};lim.appendChild(x)}
-if(nav&&'IntersectionObserver' in window){var L={},cur;nav.querySelectorAll('a[href^="#"]').forEach(function(a){L[a.getAttribute('href').slice(1)]=a});
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=L[e.target.id];if(!a||a===cur)return;
-if(cur)cur.classList.remove('on');a.classList.add('on');cur=a;nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.clientWidth/2,behavior:'smooth'})})},{rootMargin:'-15% 0px -75% 0px'});
-Object.keys(L).forEach(function(id){var t=d.getElementById(id);if(t)io.observe(t)})}
-})();</script>
 </body></html>

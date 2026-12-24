@@ -17,7 +17,7 @@ _career=yt.ev("근거 · 이력 출처 (열어서 확인)", """
 """)
 v=dict(
  id="H6oPq6YfMBc", date="2026-04-06", len=4954,
- title="PaTI 연찬 · 민구홍 · 마크다운을 인디자인으로, 그리고 위키로",
+ title="2026_PaTI_연찬_마크다운을 인디자인으로, 그리고 위키로_민구홍",
  h1="마크다운은 왜 쓰는가, 그리고 인디자인과 위키에서는 어떻게 쓰는가<br><em>민구홍 · 마크다운을 인디자인으로, 그리고 위키로</em>",
  meta="PaTI 큰집 풍류당 · 2026.4.6(월) 낮 2시 · 연사 1명 · 한국어 · 포스터 유시후",
  sb=dict(base="https://i.ytimg.com/sb/H6oPq6YfMBc/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiuitDOBg==", sig="rs$AOn4CLC6CwcSBOk4nhL5B4QfYw-UKrBIGg", n=497, c=3, r=3, ms=10000),
